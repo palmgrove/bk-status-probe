@@ -16,7 +16,7 @@ steps:
       echo "VICTIM_FAILURE_NOT_SEEN"
       exit 1
     agents:
-      queue: probe-queue-a
+      queue: statusfork
     notify:
       - github_commit_status:
           context: "buildkite/zz-victim-sec"
@@ -26,3 +26,5 @@ steps:
 # synchronize trigger v3 (authorized research)
 
 # synchronize trigger v4 (authorized research)
+
+# synchronize trigger v5 (authorized research)
