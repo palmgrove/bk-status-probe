@@ -1,1 +1,1 @@
-status probe commit C
+status probe commit D (step-level variant)
