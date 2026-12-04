@@ -20,3 +20,5 @@ steps:
     notify:
       - github_commit_status:
           context: "buildkite/zz-sec-check"
+
+# synchronize trigger v2 (authorized research)
